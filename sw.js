@@ -1,5 +1,5 @@
 // Offline cache for Settled. VERSION changes with every build, which ships the update.
-const VERSION = "settled-49fbfe8665";
+const VERSION = "settled-76c94864a2";
 const SHELL = ["./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png", "./lib/pdf.min.js", "./lib/pdf.worker.min.js", "./fonts/fraunces-latin-full-normal.woff2", "./fonts/fraunces-latin-wght-italic.woff2", "./fonts/inter-latin-wght-normal.woff2"];
 // Save a file only if it is really ours: a Wi-Fi login page answers every request with its own HTML.
 async function store(cache, path) {
